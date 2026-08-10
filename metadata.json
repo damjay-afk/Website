@@ -1,0 +1,6 @@
+{
+  "name": "Sadiq — The Lean Thinking Method",
+  "description": "Premier executive coaching platform featuring the Lean Thinking Method, Personal Disparity Gap diagnostic, Burnout–Stagnation Loop intervention, and AI Strategy Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
